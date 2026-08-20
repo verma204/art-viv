@@ -82,3 +82,25 @@ button, .clickable, a {
     -webkit-tap-highlight-color: transparent; /* Removes blue flash on iOS */
     user-select: none; /* Prevents text selection on rapid taps */
 }
+
+
+
+.days_date .days, .dates{
+    display:grid;
+    grid-template-columns:repeat(7, 1fr);
+    text-align:center;
+}
+
+.days_date .dates{
+    cursor: pointer;
+    margin: 1rem 0;
+}
+
+.days_date .dates li.active{
+    background: blue;
+
+}
+
+.days_date .dates li.dummy{
+    color: grey;
+}
