@@ -46,8 +46,8 @@ function animate() {
 }
 
 function populateArrows(){
-    for (let i = 0; i <= 40; i++) {
-        for (let j = 0; j <= 25; j++) {
+    for (let i = 0; i <= 100; i++) {
+        for (let j = 0; j <= 100; j++) {
             drawArrow(50 * i, 50 * j);
         }
     }
@@ -61,9 +61,9 @@ function drawArrow(x, y) {
 
     //Min Max detections
     if (dist < 7) return;
-    /*
+    
     if (dist > 100) return;
-    */
+    
     
     const angle = Math.atan2(dy,dx) + Math.PI
     
