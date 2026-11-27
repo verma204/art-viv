@@ -60,7 +60,7 @@ header, main {
     font-weight: 500;
 }
 
-.navlinks a:hover {
+.nav-links a:hover {
   color: #2c3e50;
   text-decoration: none;
 }
@@ -103,4 +103,142 @@ button, .clickable, a {
 
 .days_date .dates li.dummy{
     color: grey;
+}
+
+.projects-page {
+    width: min(1100px, 100%);
+    margin: 0 auto;
+    padding: 60px 24px;
+}
+
+.projects-intro {
+    margin-bottom: 32px;
+}
+
+.projects-intro h1 {
+    font-size: 2.5rem;
+    margin-bottom: 8px;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.project-card {
+    overflow: hidden;
+    background: white;
+    border: 1px solid #e5e5e5;
+    border-radius: 16px;
+    transition: border-color 0.2s;
+}
+
+.project-card:hover {
+    border-color: #b432dc;
+}
+
+.featured-project {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.project-image,
+.project-placeholder {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    object-fit: contain;
+    background: #f7f4fa;
+}
+
+.featured-project .project-image {
+    height: 100%;
+}
+
+.project-placeholder {
+    display: grid;
+    place-items: center;
+    padding: 24px;
+    color: #8641a0;
+}
+
+.project-content {
+    padding: 28px;
+}
+
+.project-content h2 {
+    margin-bottom: 12px;
+}
+
+.project-label {
+    display: inline-block;
+    margin-bottom: 12px;
+    color: #8641a0;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.project-highlights {
+    margin: 16px 0;
+    padding-left: 20px;
+}
+
+.project-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 20px;
+    list-style: none;
+}
+
+.project-tags li {
+    padding: 4px 10px;
+    background: #f4edf8;
+    border-radius: 6px;
+    font-size: 0.8rem;
+}
+
+.project-links {
+    margin-top: 24px;
+}
+
+.project-links a {
+    color: #8641a0;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.project-links a:hover {
+    text-decoration: underline;
+}
+
+.introduction-and-navbar nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+@media (max-width: 700px) {
+    .projects-grid,
+    .featured-project {
+        grid-template-columns: 1fr;
+    }
+
+    .introduction-and-navbar {
+        flex-wrap: wrap;
+        gap: 16px;
+    }
+}
+.nav-links .projects-button {
+    padding: 10px 20px;
+    background-color: #8641a0;
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.nav-links .projects-button:hover {
+    background-color: #6c3282;
 }

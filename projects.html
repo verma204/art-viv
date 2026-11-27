@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0)">
+
+    <title>Projects | Aarush Verma</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <canvas id="elec-pot-bg" aria-hidden="true"></canvas>
+
+    <header class="introduction-and-navbar">
+        <a href="index.html">Aarush Verma</a>
+
+        <nav aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="projects.html" aria-current="page">Projects</a>
+            <a href="thoughts.html">Thoughts</a>
+        </nav>
+    </header>
+
+    <main class="projects-page">
+        <section class="projects-intro">
+            <h1>Projects</h1>
+            <p>
+                Things I've built to explore engineering,
+                probability, and software.
+            </p>
+        </section>
+
+        <section class="projects-grid" aria-label="My projects">
+
+            <!-- Featured project spans both columns -->
+            <article class="project-card featured-project">
+                <!-- Replace this path with your screenshot -->
+                <img
+                    class="project-image"
+                    src="images/Poker-Database.png"
+                    alt="Poker hand replayer interface"
+                >
+
+                <div class="project-content">
+                    <span class="project-label">Featured project</span>
+
+                    <h2>Poker Analytics &amp; Hand Replayer</h2>
+
+                    <p>
+                        Turning poker hand histories into searchable
+                        data, player statistics, and hand replays.
+                    </p>
+
+                    <ul class="project-highlights">
+                        <li>Parse and store hand histories</li>
+                        <li>Replay actions across each street</li>
+                        <li>Analyze player tendencies</li>
+                    </ul>
+
+                    <ul class="project-tags" aria-label="Technologies">
+                        <li>Python</li>
+                        <li>SQLite</li>
+                        <li>Tkinter</li>
+                    </ul>
+
+                    <div class="project-links">
+                        <!-- Create this detail page before publishing -->
+                        <a href="projects/poker-replayer.html">
+                            View project &rarr;
+                        </a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="project-card">
+                <img
+                    class="project-image"
+                    src="images/Poker-Equity-Calculator.png"
+                    alt="Poker equity calculator with range selection"
+                    loading="lazy"
+                >
+
+                <div class="project-content">
+                    <h2>Poker Equity Calculator</h2>
+
+                    <p>
+                        Compare poker hands and ranges to calculate
+                        equity across different boards.
+                    </p>
+
+                    <ul class="project-tags" aria-label="Technologies">
+                        <li>Python</li>
+                        <li>Tkinter</li>
+                        <li>treys</li>
+                    </ul>
+
+                    <div class="project-links">
+                        <a href="projects/equity-calculator.html">
+                            View project &rarr;
+                        </a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="project-card">
+                <img
+                    class="project-image"
+                    src="images/Electric-Playground.gif"
+                    alt="Poker equity calculator with range selection"
+                    loading="lazy"
+                >
+                
+
+                <div class="project-content">
+                    <span class="project-label">In progress</span>
+
+                    <h2>Electric Field Playground</h2>
+
+                    <p>
+                        An interactive experiment for exploring
+                        charges and electric fields.
+                    </p>
+
+                    <ul class="project-tags" aria-label="Technologies">
+                        <li>JavaScript</li>
+                        <li>Canvas</li>
+                        <li>HTML / CSS</li>
+                    </ul>
+                </div>
+            </article>
+
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
