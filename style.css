@@ -54,15 +54,15 @@ header, main {
     align-items: flex-end;
 }
 
-.nav-links a {
-    text-decoration: none;
-    color: #333;
-    font-weight: 500;
-}
-
+.nav-links a,
 .nav-links a:hover {
-  color: #2c3e50;
-  text-decoration: none;
+    padding: 0;
+    color: #333;
+    background: none;
+    border: none;
+    font-size: 1rem;
+    font-weight: 500;
+    text-decoration: none;
 }
 
 .introduction{
@@ -230,15 +230,4 @@ button, .clickable, a {
         flex-wrap: wrap;
         gap: 16px;
     }
-}
-.nav-links .projects-button {
-    padding: 10px 20px;
-    background-color: #8641a0;
-    color: white;
-    border-radius: 8px;
-    text-decoration: none;
-}
-
-.nav-links .projects-button:hover {
-    background-color: #6c3282;
 }
